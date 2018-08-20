@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-public static bool IsVersionDefined(Commit commit, string projectDirectory = null);
+public static bool IsVersionDefined(LibGit2Sharp.Commit commit, string projectDirectory = null);
 ~~~~
 ##### Parameters
 *commit*

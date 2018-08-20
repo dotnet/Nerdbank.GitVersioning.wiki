@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-public static JsonSerializerSettings GetJsonSettings(bool includeDefaults = false);
+public static Newtonsoft.Json.JsonSerializerSettings GetJsonSettings(bool includeDefaults = false);
 ~~~~
 ##### Parameters
 *includeDefaults*

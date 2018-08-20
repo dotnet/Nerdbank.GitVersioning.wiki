@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-public static Nerdbank.GitVersioning.VersionOptions GetVersion(Commit commit, string repoRelativeProjectDirectory = null);
+public static Nerdbank.GitVersioning.VersionOptions GetVersion(LibGit2Sharp.Commit commit, string repoRelativeProjectDirectory = null);
 ~~~~
 ##### Parameters
 *commit*

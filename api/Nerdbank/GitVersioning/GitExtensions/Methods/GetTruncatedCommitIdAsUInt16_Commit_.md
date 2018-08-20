@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-public static ushort GetTruncatedCommitIdAsUInt16(this Commit commit);
+public static ushort GetTruncatedCommitIdAsUInt16(this LibGit2Sharp.Commit commit);
 ~~~~
 ##### Parameters
 *commit*

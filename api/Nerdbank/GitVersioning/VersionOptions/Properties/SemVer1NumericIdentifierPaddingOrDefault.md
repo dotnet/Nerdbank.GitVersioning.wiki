@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-[JsonIgnore]
+[Newtonsoft.Json.JsonIgnore]
 public int SemVer1NumericIdentifierPaddingOrDefault
 {
 get;

@@ -24,5 +24,8 @@ public static class GitExtensions
 |[GetCommitFromTruncatedIdInteger(Repository, Int32)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/GetCommitFromTruncatedIdInteger_Repository%2c%20Int32_.md)|Looks up a commit by an integer that captures the first for bytes of its ID.|
 |[GetCommitFromVersion(Repository, Version, String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/GetCommitFromVersion_Repository%2c%20Version%2c%20String_.md)|Looks up the commit that matches a specified version number.|
 |[GetCommitsFromVersion(Repository, Version, String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/GetCommitsFromVersion_Repository%2c%20Version%2c%20String_.md)|Looks up the commits that match a specified version number.|
+|[HelpFindLibGit2NativeBinaries(String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/HelpFindLibGit2NativeBinaries_String_.md)|Assists the operating system in finding the appropriate native libgit2 module.|
+|[TryHelpFindLibGit2NativeBinaries(String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/TryHelpFindLibGit2NativeBinaries_String_.md)|Assists the operating system in finding the appropriate native libgit2 module.|
+|[AddDirectoryToPath(String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/AddDirectoryToPath_String_.md)|Add a directory to the PATH environment variable if it isn't already present.|
 |[FindLibGit2NativeBinaries(String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/FindLibGit2NativeBinaries_String_.md)|Finds the directory that contains the appropriate native libgit2 module.|
 |[OpenGitRepo(String)](/api/Nerdbank/GitVersioning/GitExtensions/Methods/OpenGitRepo_String_.md)|Opens a  found at or above a specified path.|

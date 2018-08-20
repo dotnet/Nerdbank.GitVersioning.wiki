@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-public static Repository OpenGitRepo(string pathUnderGitRepo);
+public static LibGit2Sharp.Repository OpenGitRepo(string pathUnderGitRepo);
 ~~~~
 ##### Parameters
 *pathUnderGitRepo*

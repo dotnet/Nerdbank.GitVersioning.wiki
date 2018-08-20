@@ -6,7 +6,7 @@
 **Assembly:** NerdBank.GitVersioning (in NerdBank.GitVersioning.dll)
 ## Syntax
 ~~~~csharp
-[JsonProperty(/*Could not decode attribute arguments.*/)]
+[Newtonsoft.Json.JsonProperty(DefaultValueHandling = Newtonsoft.Json.DefaultValueHandling.Ignore)]
 public Nerdbank.GitVersioning.VersionOptions.NuGetPackageVersionOptions NuGetPackageVersion
 {
 [System.Runtime.CompilerServices.CompilerGenerated]
